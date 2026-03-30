@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+
+# Data files (generated, not committed)
+data/*.parquet
+data/*.joblib
+data/*.csv
+!data/generate_synthetic.py
+
+# MLflow
+mlruns/
+mlflow/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.venv/
